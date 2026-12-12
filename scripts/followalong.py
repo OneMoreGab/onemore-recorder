@@ -7,7 +7,7 @@ then says it. Cut points come from Paraformer character timings, placed in the m
 phrases. Everything runs on this machine.
 
     python3 followalong.py --lines <version>/lines.json --clips <folder with <id>.wav or .mp3> --out <new version folder>
-                           [--name 慕溪跟读版] [--max 9] [--names 路得,拿俄米] [--asr-dir <folder with <id>.chars.json>]
+                           [--name 孩子跟读版] [--max 9] [--names 路得,拿俄米] [--asr-dir <folder with <id>.chars.json>]
 
 --max    longest phrase in Chinese characters before a new one starts (default 9; a four-year-old manages 4-9)
 --names  proper names the dictation may mishear; phrases that contain one list it in `names`
